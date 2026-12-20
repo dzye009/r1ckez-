@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>r1ckez.Store</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b1118">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 
 :root{--bg:#0b1118;--panel:#121c27;--panel2:#192635;--text:#f4f7fb;--muted:#9eacba;--green:#20c56b;--line:#293746;--amber:#f3bd57;--red:#f27777}
@@ -318,6 +322,7 @@ $('csvBtn').addEventListener('click',()=>{
 
 updatePrice();
 loadPublicPrice();
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
 </script>
 <div class="wachannelbtn" id="wabutton">
   <style>@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.1)}100%{transform:scale(1)}}</style>
